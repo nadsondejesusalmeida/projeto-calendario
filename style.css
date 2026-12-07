@@ -22,17 +22,32 @@
 body > header {
 	margin-bottom: 15px;
 	width: 100%;
-	height: 40px;
+	height: 50px;
 	display: flex;
-	justify-content: center;
+	justify-content: space-between;
 	align-items: center;
 	background-color: var(--primary-accent-color);
 	color: var(--primary-text-color);
 	transition: var(--color-transition);
 }
 
-body > header h1 {
+body > header button {
+	width: 50px;
+	height: 50px;
 	font-size: 1.5em;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: var(--primary-text-color);
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+body > header h1 {
+	margin: 0 10px 0 0;
+	font-size: 1.5em;
+	user-select: none;
 }
 
 main {
