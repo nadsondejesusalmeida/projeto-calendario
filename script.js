@@ -1,3 +1,5 @@
+import { initGlobalSidebar, initGlobalFooter } from '/assets/scripts/index.js';
+
 const currentDate = document.querySelector('.current-date'),
 	previousNextIcon = document.querySelectorAll('.button-container button'),
 	daysTag = document.querySelector('.days');
@@ -51,6 +53,8 @@ const renderCalendar = () => {
 }
 
 renderCalendar();
+initGlobalSidebar();
+initGlobalFooter();
 
 previousNextIcon.forEach((icon) => {
 	icon.addEventListener('click', () => {
