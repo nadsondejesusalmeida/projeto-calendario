@@ -1,4 +1,8 @@
-import { initGlobalSidebar, initGlobalFooter } from '/assets/scripts/index.js';
+import {
+	initTheme,
+	initGlobalSidebar,
+	initGlobalFooter
+} from '/assets/scripts/index.js';
 
 const currentDate = document.querySelector('.current-date'),
 	previousNextIcon = document.querySelectorAll('.button-container button'),
@@ -53,6 +57,7 @@ const renderCalendar = () => {
 }
 
 renderCalendar();
+initTheme();
 initGlobalSidebar();
 initGlobalFooter();
 
