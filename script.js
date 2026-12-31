@@ -1,5 +1,5 @@
 import {
-	initTheme,
+	setupTheme,
 	initGlobalSidebar,
 	initGlobalFooter
 } from '/assets/scripts/index.js';
@@ -57,7 +57,7 @@ const renderCalendar = () => {
 }
 
 renderCalendar();
-initTheme();
+setupTheme();
 initGlobalSidebar();
 initGlobalFooter();
 
